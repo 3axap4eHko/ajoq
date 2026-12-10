@@ -1,6 +1,6 @@
 {
   "name": "ajoq",
-  "version": "0.1.221",
+  "version": "0.1.222",
   "description": "",
   "type": "module",
   "types": "build/index.d.ts",
